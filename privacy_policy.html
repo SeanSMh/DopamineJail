@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #7f8c8d;
+            border-top: 1px solid #eaeaea;
+            padding-top: 20px;
+        }
+        code {
+            background-color: #f8f9fa;
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #e83e8c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>隐私政策</h1>
+        <p><strong>更新时间：</strong>2026-02-12</p>
+
+        <h2>1. 我们收集的信息</h2>
+        <p>为实现启动器和阻断功能，我们会在设备本地处理以下信息：</p>
+        <ul>
+            <li><strong>已安装应用信息：</strong>包名、应用名称</li>
+            <li><strong>应用使用统计：</strong>使用时长、最近使用时间</li>
+            <li><strong>阻断配置：</strong>每个应用对应的策略、难度与分类标记</li>
+            <li><strong>行为记录：</strong>意图确认记录、绕过检测日志</li>
+            <li><strong>活动识别数据：</strong>仅在步数解锁时读取计步传感器数据</li>
+        </ul>
+        <p>我们<strong>不会</strong>读取应用内容（如消息正文、图片、联系人、通话内容等）。</p>
+
+        <h2>2. 信息用途</h2>
+        <ul>
+            <li>展示首页应用列表</li>
+            <li>执行阻断策略（呼吸、输入、意图确认、步数解锁）</li>
+            <li>提供统计和行为分析</li>
+            <li>检测绕过行为</li>
+        </ul>
+
+        <h2>3. 权限说明</h2>
+        <ul>
+            <li><strong>Usage Stats (<code>PACKAGE_USAGE_STATS</code>)：</strong>
+                <ul>
+                    <li>用于统计和冷却/绕过逻辑</li>
+                    <li>拒绝后相关统计功能会降级</li>
+                </ul>
+            </li>
+            <li><strong>Activity Recognition (<code>ACTIVITY_RECOGNITION</code>)：</strong>
+                <ul>
+                    <li>用于步数解锁</li>
+                    <li>拒绝后自动降级为意图确认</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>4. 数据存储与共享</h2>
+        <ul>
+            <li>当前版本数据仅存储在设备本地数据库。</li>
+            <li>当前版本不将上述数据上传到开发者服务器。</li>
+            <li>当前版本不将数据出售或共享给第三方广告商。</li>
+        </ul>
+
+        <h2>5. 用户控制</h2>
+        <ul>
+            <li>用户可在系统设置中随时撤销权限。</li>
+            <li>用户可在应用内清空意图日志。</li>
+            <li>卸载应用后，本地数据会被系统清除。</li>
+        </ul>
+
+        <h2>6. 联系方式</h2>
+        <ul>
+            <li>开发者名称：Bril</li>
+            <li>联系邮箱：seans8016@gmail.com</li>
+        </ul>
+        
+        <div class="footer">
+            <p>&copy; 2026 Bril. 保留所有权利。</p>
+        </div>
+    </div>
+</body>
+</html>
